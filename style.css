@@ -1,0 +1,35 @@
+*{ /*  documento todo / reset basico */
+    box-sizing: border-box; /* cada caixa respeita seu espaço*/
+    margin: 0%; /* não ter espaço/ */
+    padding: 0%; /* espaço interno das caixas */
+}
+
+p{
+   
+   color: darkgreen;
+}
+a{
+    color: cornflowerblue;
+
+}
+    #keth{
+    margin: 50px; /* espaço das caixas lateral  */
+    padding: 400px;  /* espaço interno */
+    border: solid blue 400px; /* outra borda externa */
+    background-color: chocolate;
+    color: azure;
+    width: 300px;
+    height: 40px;
+}
+
+#br{
+    background-color: darkblue;
+    color: aquamarine;
+    width: 600px;
+    height: 700px;
+    margin: 55px; /* espaço das bordas */
+    padding: 330px;  /* borda interna */
+    border: solid green 320px;  /* broda externa*/ 
+    background-color: deeppink; /* borda da palavra */ 
+}
+
